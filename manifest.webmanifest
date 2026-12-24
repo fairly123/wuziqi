@@ -1,0 +1,19 @@
+{
+  "name": "落子有方 · 五子棋陪练",
+  "short_name": "落子有方",
+  "description": "陪她下一盘，边下边学的五子棋陪练网页。",
+  "lang": "zh-CN",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f3f0e8",
+  "theme_color": "#14251f",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
